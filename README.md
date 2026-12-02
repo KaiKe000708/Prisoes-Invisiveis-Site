@@ -1,112 +1,115 @@
-# Prisões Invisíveis: A Escravidão do Século XXI
+# Prisões Invisíveis: a escravidão do século XXI
 
-Site interativo desenvolvido como atividade curricular da faculdade, com o objetivo de refletir sobre os impactos da pressão profissional e acadêmica na saúde mental de jovens, abordando temas como ansiedade, burnout, depressão, vícios e rotina de sobrecarga.
+Site interativo desenvolvido como atividade curricular da faculdade. O projeto propõe uma reflexão sobre como a pressão profissional e acadêmica afeta a saúde mental de jovens, abordando ansiedade, burnout, depressão, vícios e rotinas de sobrecarga.
 
 🔗 **[Acessar o site](https://kaike000708.github.io/Prisoes-Invisiveis-Site/)**
 
----
+![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=ffffff)
+![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=ffffff)
+![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=ffffff)
 
-## 📖 Sobre o projeto
+![Página inicial](docs/screenshots/01_inicio.jpg)
 
-O projeto nasceu como trabalho acadêmico, mas também serve como ambiente de prática de **HTML, CSS e JavaScript puros** (sem frameworks), explorando efeitos visuais, animações, interatividade e transições entre páginas para criar uma experiência imersiva em torno de um tema sério.
+## Sobre o projeto
 
-## ✨ Funcionalidades e efeitos
+Além de cumprir o objetivo acadêmico, o site foi uma oportunidade de praticar HTML, CSS e JavaScript puros, sem frameworks. A proposta foi usar animações, transições e interatividade para criar uma experiência imersiva, sem perder o cuidado que um tema sério exige.
 
-**Experiência visual**
+## Experiência visual
 
-- 🌧️ Animação de chuva em `<canvas>` (com profundidade, vento e respingos) na página inicial e na página 404
-- ⌨️ Efeito de texto digitado (typing effect) com frases rotativas
-- 🎞️ Transições animadas de entrada e saída entre páginas
-- 📜 Marquee (texto em rolagem contínua) com os temas do site
-- ✨ Efeitos ao rolar a página: fade-in, entrada escalonada dos cards e títulos revelados com efeito de cortina
-- 🎴 Efeito 3D sutil (tilt) nos cards ao passar o mouse
-- 🔢 Números que contam de 0 até o valor final ao entrar na tela (estatísticas e custos)
+A página inicial e a página 404 têm uma animação de chuva feita em `<canvas>`, com profundidade, vento e respingos. A abertura combina um efeito de texto digitado com frases que se alternam e uma faixa em rolagem contínua com os temas do site.
 
-**Interatividade por página**
+Ao longo da rolagem, os elementos entram com fade, os cards aparecem em sequência e os títulos são revelados com um efeito de cortina. Os cards ganham uma leve inclinação 3D ao passar o mouse, e os números de estatísticas e custos contam a partir do zero quando entram na tela. A navegação entre páginas tem transições animadas de entrada e saída.
 
-- 🎬 **Depressão:** vídeo de abertura que desacelera e congela em um quadro específico, com poeira flutuando em `<canvas>` e gráfico "então x agora" animado
-- 🫁 **Ansiedade:** exercício de respiração quadrada guiado (4 segundos por fase), ativado ao clicar no círculo
-- 💸 **Vícios:** cards de estatísticas e cálculo de quanto custa fumar por mês e por ano
-- 📊 **Tabela:** dados carregados de um arquivo JSON via `fetch`, com busca por texto, filtro por nível de atenção e ordenação por coluna (inclusive via teclado)
-- 🖼️ **Fotos:** galeria com lightbox (clique para ampliar, `Esc` para fechar)
-- 📬 **Contato:** formulário funcional com envio via [Formspree](https://formspree.io/) e proteção anti-spam com [Cloudflare Turnstile](https://www.cloudflare.com/products/turnstile/)
+## Algumas telas
 
-**Acessibilidade e responsividade**
-
-- 📱 Layout responsivo com menu hambúrguer no celular
-- ♿ Submenu "Causas" navegável por teclado (Tab + Enter), com `aria-expanded` sincronizado para leitores de tela
-- 🎚️ Animações reduzidas para quem usa `prefers-reduced-motion`
-- 🧭 Página 404 personalizada
-
-**SEO e métricas**
-
-- 🔎 Meta tags de descrição, Open Graph e Twitter Card para pré-visualização ao compartilhar o link
-- 🗺️ `robots.txt` e `sitemap.xml` para indexação
-- 📈 Google Tag Manager para análise de acessos
-
-## 🗺️ Páginas do site
-
-| Página | Tema |
+| Depressão: gráfico de afastamentos | Ansiedade: respiração guiada |
 |---|---|
-| `index.html` | Página inicial / abertura do site |
-| `paginas/causas.html` | Causas da escravidão moderna (pobreza, desigualdade, corrupção, falta de educação e leis fracas) |
+| ![Gráfico da página de depressão](docs/screenshots/02_depressao.jpg) | ![Exercício de respiração](docs/screenshots/03_ansiedade.jpg) |
+
+| Tabela interativa | Vícios: estatísticas |
+|---|---|
+| ![Tabela com busca e filtros](docs/screenshots/04_tabela.jpg) | ![Cards de estatísticas](docs/screenshots/05_vicios.jpg) |
+
+## Recursos por página
+
+| Página | Recurso |
+|---|---|
+| Depressão | Vídeo de abertura que desacelera até congelar em um quadro, partículas de poeira em `<canvas>` e um gráfico animado comparando "então" e "agora" |
+| Ansiedade | Exercício guiado de respiração quadrada, com 4 segundos por fase, iniciado ao clicar no círculo |
+| Vícios | Cards de estatísticas e cálculo do custo de fumar por mês e por ano |
+| Tabela | Dados carregados de um arquivo JSON via `fetch`, com busca por texto, filtro por nível de atenção e ordenação por coluna, também pelo teclado |
+| Fotos | Galeria com ampliação ao clicar; a tecla `Esc` fecha a imagem |
+| Contato | Formulário funcional enviado pelo [Formspree](https://formspree.io/), com proteção contra spam do [Cloudflare Turnstile](https://www.cloudflare.com/products/turnstile/) |
+
+## Acessibilidade e responsividade
+
+O layout se adapta a telas pequenas, com menu hambúrguer no celular. O submenu "Causas" pode ser navegado pelo teclado (Tab e Enter) e mantém o atributo `aria-expanded` sincronizado para leitores de tela. Para quem ativa a preferência `prefers-reduced-motion` no sistema, as animações são reduzidas. O site também conta com uma página 404 personalizada.
+
+<p align="center">
+  <img src="docs/screenshots/06_celular.jpg" width="280" alt="Versão para celular">
+</p>
+
+## SEO e métricas
+
+As páginas têm meta tags de descrição, Open Graph e Twitter Card, para que o link apareça com título, descrição e imagem ao ser compartilhado. Os arquivos `robots.txt` e `sitemap.xml` orientam a indexação, e o Google Tag Manager registra as métricas de acesso.
+
+## Páginas do site
+
+| Arquivo | Conteúdo |
+|---|---|
+| `index.html` | Página inicial e abertura do site |
+| `paginas/causas.html` | Causas da escravidão moderna: pobreza, desigualdade, corrupção, falta de educação e leis fracas |
 | `paginas/ansiedade.html` | Ansiedade: causas, sintomas, impactos nos jovens e exercício de respiração |
-| `paginas/burnout.html` | Burnout: o estresse que destrói os jovens, sua escalada e prevenção |
-| `paginas/depressao.html` | Depressão e trabalho: a prisão moderna |
-| `paginas/vicios.html` | Vícios: a fuga que aprisiona (álcool e cigarro) |
+| `paginas/burnout.html` | Burnout: como o estresse se agrava e como preveni-lo |
+| `paginas/depressao.html` | Depressão e trabalho |
+| `paginas/vicios.html` | Vícios como fuga: álcool e cigarro |
 | `paginas/rotina.html` | Rotina de sobrecarga |
 | `paginas/impacto.html` | Impactos da saúde mental na vida |
-| `paginas/solucoes.html` | Soluções para as "prisões invisíveis" |
+| `paginas/solucoes.html` | Caminhos para sair das "prisões invisíveis" |
 | `paginas/reflexao.html` | Reflexão final |
 | `paginas/tabela.html` | Tabela interativa com causas, sinais e prevalência de cada condição |
-| `paginas/fotos.html` | Galeria de imagens utilizadas no site |
+| `paginas/fotos.html` | Galeria das imagens usadas no site |
 | `paginas/links.html` | Links úteis sobre saúde mental |
-| `paginas/contato.html` | Contato |
+| `paginas/contato.html` | Formulário de contato |
 | `404.html` | Página de erro personalizada |
 
-## 📁 Estrutura do repositório
+## Estrutura do repositório
 
 ```
 Prisoes-Invisiveis-Site/
-├── css/                  # Estilos (globais, transições e um arquivo por página)
-├── js/                   # Scripts (chuva, transições, tabela, formulário, galeria etc.)
-├── json/                 # Dados consumidos pela tabela (dados.json)
-├── imagens/              # Imagens organizadas por tema (WebP) e favicons
-├── videos/               # Vídeo usado na página de depressão
-├── paginas/              # Páginas internas (HTML)
-├── index.html            # Página inicial
-├── 404.html              # Página de erro personalizada
+├── css/          estilos globais, transições e um arquivo por página
+├── js/           chuva, transições, tabela, formulário, galeria e demais scripts
+├── json/         dados.json, usado pela tabela
+├── imagens/      imagens por tema (WebP) e favicons
+├── videos/       vídeo da página de depressão
+├── paginas/      páginas internas
+├── docs/         capturas de tela usadas neste README
+├── index.html
+├── 404.html
 ├── robots.txt
 └── sitemap.xml
 ```
 
-## 🛠️ Tecnologias
+## Tecnologias e serviços
 
-<p>
-<img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=ffffff"/>
-<img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=ffffff"/>
-<img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=ffffff"/>
-</p>
+O site é feito apenas com HTML, CSS e JavaScript, sem frameworks nem etapa de build. Três serviços externos complementam o projeto: o Formspree, para o envio do formulário; o Cloudflare Turnstile, para a proteção contra spam; e o Google Tag Manager, para as métricas.
 
-Serviços externos utilizados: **Formspree** (envio do formulário), **Cloudflare Turnstile** (anti-spam) e **Google Tag Manager** (métricas).
+## Como rodar localmente
 
-## 🚀 Rodando localmente
-
-Como o site usa `fetch` para carregar o `json/dados.json` (página da tabela), abrir o `index.html` direto no navegador (`file://`) não é suficiente: o navegador bloqueia essa requisição. Sirva a pasta com qualquer servidor local, por exemplo:
+Abrir o `index.html` diretamente no navegador não basta, porque a página da tabela carrega o `json/dados.json` via `fetch`, e o navegador bloqueia essa requisição em arquivos locais. É preciso servir a pasta com um servidor local, como o do Python:
 
 ```bash
-# Python
 python -m http.server 8000
 ```
 
-Depois acesse `http://localhost:8000` no navegador.
+Depois, acesse `http://localhost:8000` no navegador.
 
-## 🌐 Deploy
+## Publicação
 
-O site está publicado via **GitHub Pages** diretamente a partir deste repositório.
+O site é publicado pelo GitHub Pages, diretamente a partir deste repositório.
 
----
+## Observações
 
-## ✏️ Notas
+Projeto desenvolvido para fins educacionais, como atividade curricular. O repositório também serve como espaço de prática e experimentação com efeitos visuais e interações em JavaScript puro.
 
-Projeto desenvolvido para fins educacionais, como atividade curricular. Fica aqui também como espaço de prática e experimentação com efeitos visuais e interações em JavaScript puro.
+O conteúdo tem caráter informativo e não substitui o acompanhamento de um profissional de saúde mental. Em caso de sofrimento emocional, o CVV atende gratuitamente pelo telefone 188, 24 horas por dia.
